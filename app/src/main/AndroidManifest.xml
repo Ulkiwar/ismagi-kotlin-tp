@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.TPApp">
+
+        <!-- TP06 : l'accueil est la seule activité de lancement -->
+        <activity
+            android:name=".tp06.AccueilActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity android:name=".tp04.Tp04Activity" android:exported="false" />
+        <activity android:name=".tp05.Tp05Activity" android:exported="false" />
+        <activity android:name=".tp07.Tp07Activity" android:exported="false" />
+        <activity android:name=".tp08.Tp08Activity" android:exported="false" />
+        <activity android:name=".tp09.Tp09Activity" android:exported="false" />
+        <activity android:name=".tp09.ProfilActivity" android:exported="false" />
+        <activity android:name=".tp10.Tp10Activity" android:exported="false" />
+        <activity android:name=".tp11.Tp11Activity" android:exported="false" />
+        <activity android:name=".tp12.Tp12Activity" android:exported="false" />
+        <activity android:name=".tp13.Tp13Activity" android:exported="false" />
+        <activity android:name=".tp14.Tp14Activity" android:exported="false" />
+    </application>
+
+</manifest>

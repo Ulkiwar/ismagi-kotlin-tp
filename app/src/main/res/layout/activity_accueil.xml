@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Travaux pratiques"
+            android:textSize="24sp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp"
+            android:text="TP01 à TP03 sont des exercices Kotlin en console (module console) : boutons désactivés. TP06 est cet écran d’accueil." />
+
+        <Button
+            android:id="@+id/btnTp01"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="TP01 — Premiers programmes (console)"
+            android:enabled="false" />
+
+        <Button
+            android:id="@+id/btnTp02"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="TP02 — Contrôle et fonctions (console)"
+            android:enabled="false" />
+
+        <Button
+            android:id="@+id/btnTp03"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="TP03 — Classes et héritage (console)"
+            android:enabled="false" />
+
+        <Button
+            android:id="@+id/btnTp04"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="TP04 — Carte étudiante" />
+
+        <Button
+            android:id="@+id/btnTp05"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="TP05 — Tableau de bord" />
+
+        <Button
+            android:id="@+id/btnTp07"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="TP07 — Compteur interactif" />
+
+        <Button
+            android:id="@+id/btnTp08"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="TP08 — Formulaire d’inscription" />
+
+        <Button
+            android:id="@+id/btnTp09"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="TP09 — Activities et Intents" />
+
+        <Button
+            android:id="@+id/btnTp10"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="TP10 — ListView et Adapter" />
+
+        <Button
+            android:id="@+id/btnTp11"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="TP11 — RecyclerView" />
+
+        <Button
+            android:id="@+id/btnTp12"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="TP12 — Material Design" />
+
+        <Button
+            android:id="@+id/btnTp13"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="TP13 — Canvas et vue personnalisée" />
+
+        <Button
+            android:id="@+id/btnTp14"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="TP14 — Stockage local" />
+
+    </LinearLayout>
+</ScrollView>
